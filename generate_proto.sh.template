@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Generate Protocol Buffer schema from Unity Catalog table
+# 
+# Before running this script:
+# Set your environment variables or update the values below
+
+generate_proto \
+  --uc-endpoint "https://YOUR_WORKSPACE.cloud.databricks.com" \
+  --uc-token "YOUR_DATABRICKS_PAT_TOKEN" \
+  --table "YOUR_CATALOG.YOUR_SCHEMA.telemetry_raw" \
+  --proto-msg "TelemetryRaw" \
+  --output "telemetry_schema.proto"
